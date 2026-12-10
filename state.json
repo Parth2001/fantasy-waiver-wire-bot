@@ -18,23 +18,23 @@
     },
     "13298": {
       "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796618145631
+      "injury_status": "Questionable",
+      "news_updated": 1796869524961
     },
     "8150": {
       "status": "Active",
       "injury_status": "Questionable",
-      "news_updated": 1796679647766
+      "news_updated": 1796854823294
     },
     "8408": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796625647890
+      "news_updated": 1796868024629
     },
     "11564": {
       "status": "Active",
       "injury_status": "Out",
-      "news_updated": 1795465818368
+      "news_updated": 1796862024051
     },
     "3163": {
       "status": "Active",
@@ -49,7 +49,7 @@
     "8146": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796034349256
+      "news_updated": 1796829043277
     },
     "12469": {
       "status": "Inactive",
@@ -64,12 +64,12 @@
     "4037": {
       "status": "Active",
       "injury_status": "Questionable",
-      "news_updated": 1796703320132
+      "news_updated": 1796853024377
     },
     "6801": {
       "status": "Active",
-      "injury_status": "Out",
-      "news_updated": 1796679647790
+      "injury_status": "Questionable",
+      "news_updated": 1796853623619
     },
     "11628": {
       "status": "Active",
@@ -89,7 +89,7 @@
     "9502": {
       "status": "Active",
       "injury_status": "Questionable",
-      "news_updated": 1796697017818
+      "news_updated": 1796857825043
     },
     "9225": {
       "status": "Active",
@@ -104,7 +104,7 @@
     "6794": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796626247996
+      "news_updated": 1796868624772
     },
     "11581": {
       "status": "Active",
@@ -114,7 +114,7 @@
     "4984": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796623247868
+      "news_updated": 1796871925101
     },
     "12529": {
       "status": "Inactive",
@@ -128,8 +128,8 @@
     },
     "6770": {
       "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796612445123
+      "injury_status": "Questionable",
+      "news_updated": 1796854223199
     },
     "7569": {
       "status": "Active",
@@ -138,13 +138,13 @@
     },
     "7553": {
       "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796763936041
+      "injury_status": "Questionable",
+      "news_updated": 1796851524311
     },
     "12501": {
       "status": "Active",
       "injury_status": "Questionable",
-      "news_updated": 1796615447626
+      "news_updated": 1796855723787
     },
     "8121": {
       "status": "Inactive",
@@ -154,7 +154,7 @@
     "8151": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796402415304
+      "news_updated": 1796829343309
     },
     "8183": {
       "status": "Active",
@@ -169,17 +169,17 @@
     "9997": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796002545694
+      "news_updated": 1796791838970
     },
     "6813": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1795999846451
+      "news_updated": 1796786738299
     },
     "11566": {
       "status": "Active",
-      "injury_status": "Out",
-      "news_updated": 1796676046532
+      "injury_status": "Questionable",
+      "news_updated": 1796859625567
     },
     "11783": {
       "status": "Active",
@@ -194,12 +194,12 @@
     "8155": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796034049513
+      "news_updated": 1796787638442
     },
     "5872": {
       "status": "Active",
-      "injury_status": "Out",
-      "news_updated": 1796748935898
+      "injury_status": "Questionable",
+      "news_updated": 1796848822649
     },
     "8134": {
       "status": "Active",
@@ -223,18 +223,18 @@
     },
     "6790": {
       "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796667945805
+      "injury_status": "Questionable",
+      "news_updated": 1796860525473
     },
     "5967": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796640949649
+      "news_updated": 1796831443589
     },
     "1466": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796403915394
+      "news_updated": 1796792439009
     },
     "8130": {
       "status": "Active",
@@ -244,7 +244,7 @@
     "11586": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796405715746
+      "news_updated": 1796790938936
     },
     "8676": {
       "status": "Active",
@@ -253,8 +253,8 @@
     },
     "13276": {
       "status": "Active",
-      "injury_status": "Out",
-      "news_updated": 1796752836334
+      "injury_status": null,
+      "news_updated": 1796860823898
     },
     "9226": {
       "status": "Inactive",
@@ -263,8 +263,8 @@
     },
     "2216": {
       "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796608846388
+      "injury_status": "Questionable",
+      "news_updated": 1796849422576
     },
     "8132": {
       "status": "Active",
@@ -273,13 +273,13 @@
     },
     "9487": {
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "news_updated": 1796421613289
     },
     "7525": {
       "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796729733771
+      "injury_status": "Questionable",
+      "news_updated": 1796853323047
     },
     "5022": {
       "status": "Active",
@@ -299,12 +299,12 @@
     "4046": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796402415320
+      "news_updated": 1796853624801
     },
     "7543": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796637349123
+      "news_updated": 1796788538426
     },
     "9500": {
       "status": "Active",
@@ -314,7 +314,7 @@
     "10229": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796403315310
+      "news_updated": 1796853624789
     },
     "4881": {
       "status": "Inactive",
@@ -339,7 +339,7 @@
     "11584": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796702119877
+      "news_updated": 1796784038117
     },
     "5995": {
       "status": "Active",
@@ -352,9 +352,9 @@
       "news_updated": 1796617247365
     },
     "5892": {
-      "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796650250415
+      "status": "Inactive",
+      "injury_status": "IR",
+      "news_updated": 1796836544175
     },
     "6904": {
       "status": "Inactive",
@@ -363,8 +363,8 @@
     },
     "8167": {
       "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796615146808
+      "injury_status": "Questionable",
+      "news_updated": 1796859623720
     },
     "11563": {
       "status": "Active",
@@ -393,13 +393,13 @@
     },
     "12490": {
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "news_updated": 1796421010912
     },
     "8154": {
       "status": "Inactive",
       "injury_status": "IR",
-      "news_updated": 1796235601078
+      "news_updated": 1796841021727
     },
     "3294": {
       "status": "Active",
@@ -414,7 +414,7 @@
     "2133": {
       "status": "Inactive",
       "injury_status": "IR",
-      "news_updated": 1796665252239
+      "news_updated": 1796861424211
     },
     "4039": {
       "status": "Active",
@@ -429,12 +429,12 @@
     "10236": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796623847743
+      "news_updated": 1796832043567
     },
     "12481": {
       "status": "Active",
-      "injury_status": "Out",
-      "news_updated": 1796679046496
+      "injury_status": "Questionable",
+      "news_updated": 1796851524350
     },
     "9754": {
       "status": "Active",
@@ -453,7 +453,7 @@
     },
     "8148": {
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "news_updated": 1796607644569
     },
     "10222": {
@@ -464,12 +464,12 @@
     "12534": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796667346038
+      "news_updated": 1796831143520
     },
     "12533": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796639149339
+      "news_updated": 1796801140044
     },
     "9509": {
       "status": "Active",
@@ -478,8 +478,8 @@
     },
     "421": {
       "status": "Active",
-      "injury_status": "Questionable",
-      "news_updated": 1796427311446
+      "injury_status": null,
+      "news_updated": 1796862024693
     },
     "11655": {
       "status": "Active",
@@ -499,11 +499,11 @@
     "4199": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796625648299
+      "news_updated": 1796868024630
     },
     "1479": {
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "news_updated": 1796657149648
     },
     "7523": {
@@ -514,12 +514,12 @@
     "4866": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796668546287
+      "news_updated": 1796867424635
     },
     "9484": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796616347230
+      "news_updated": 1796832043565
     },
     "7594": {
       "status": "Active",
@@ -529,7 +529,7 @@
     "8210": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796640349406
+      "news_updated": 1796834443829
     },
     "6804": {
       "status": "Active",
@@ -539,17 +539,17 @@
     "11624": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796433612439
+      "news_updated": 1796831443590
     },
     "13286": {
-      "status": "Active",
-      "injury_status": "Out",
-      "news_updated": 1796502335257
+      "status": "Inactive",
+      "injury_status": "IR",
+      "news_updated": 1796840721660
     },
     "13346": {
       "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796616347244
+      "injury_status": "Questionable",
+      "news_updated": 1796853024365
     },
     "12508": {
       "status": "Inactive",
@@ -579,7 +579,7 @@
     "12527": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796056851791
+      "news_updated": 1796783138099
     },
     "8126": {
       "status": "Inactive",
@@ -588,8 +588,8 @@
     },
     "11560": {
       "status": "Active",
-      "injury_status": "Questionable",
-      "news_updated": 1796667346064
+      "injury_status": null,
+      "news_updated": 1796874325575
     },
     "7567": {
       "status": "Inactive",
@@ -599,7 +599,7 @@
     "12545": {
       "status": "Active",
       "injury_status": "Out",
-      "news_updated": 1796503834019
+      "news_updated": 1796872825200
     },
     "9508": {
       "status": "Active",
@@ -609,12 +609,12 @@
     "7611": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796623848099
+      "news_updated": 1796841021677
     },
     "11632": {
       "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796682953107
+      "injury_status": "Questionable",
+      "news_updated": 1796853023037
     },
     "5846": {
       "status": "Active",
@@ -633,18 +633,18 @@
     },
     "5850": {
       "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796614546716
+      "injury_status": "Questionable",
+      "news_updated": 1796860223958
     },
     "11631": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796601644301
+      "news_updated": 1796830245434
     },
     "9221": {
       "status": "Active",
       "injury_status": "Questionable",
-      "news_updated": 1796675444881
+      "news_updated": 1796838321581
     },
     "13293": {
       "status": "Active",
@@ -659,7 +659,7 @@
     "7526": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796735734969
+      "news_updated": 1796803240193
     },
     "10232": {
       "status": "Inactive",
@@ -669,7 +669,7 @@
     "10213": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796190055898
+      "news_updated": 1796829943316
     },
     "9493": {
       "status": "Inactive",
@@ -679,7 +679,7 @@
     "3198": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796001946215
+      "news_updated": 1796784638201
     },
     "4983": {
       "status": "Active",
@@ -698,13 +698,13 @@
     },
     "11604": {
       "status": "Active",
-      "injury_status": "Out",
-      "news_updated": 1796080545289
+      "injury_status": "Questionable",
+      "news_updated": 1796863825959
     },
     "9756": {
       "status": "Active",
-      "injury_status": "Questionable",
-      "news_updated": 1796777437531
+      "injury_status": null,
+      "news_updated": 1796867724627
     },
     "10859": {
       "status": "Active",
@@ -718,23 +718,23 @@
     },
     "12506": {
       "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796615447646
+      "injury_status": "Questionable",
+      "news_updated": 1796839521433
     },
     "12518": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796012445458
+      "news_updated": 1796793039132
     },
     "12517": {
       "status": "Active",
       "injury_status": "Out",
-      "news_updated": 1796413510317
+      "news_updated": 1796860525486
     },
     "12474": {
       "status": "Active",
-      "injury_status": "Out",
-      "news_updated": 1795035654545
+      "injury_status": null,
+      "news_updated": 1796839221757
     },
     "9488": {
       "status": "Active",
@@ -744,17 +744,17 @@
     "13279": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796640949634
+      "news_updated": 1796856625026
     },
     "12526": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796625047871
+      "news_updated": 1796830243451
     },
     "5045": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796764536033
+      "news_updated": 1796829044861
     },
     "5927": {
       "status": "Active",
@@ -763,13 +763,13 @@
     },
     "7021": {
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "news_updated": 1796683253990
     },
     "12512": {
       "status": "Active",
       "injury_status": "Questionable",
-      "news_updated": 1796614847211
+      "news_updated": 1796838921327
     },
     "11625": {
       "status": "Active",
@@ -803,7 +803,7 @@
     },
     "8112": {
       "status": "Active",
-      "injury_status": "Questionable",
+      "injury_status": null,
       "news_updated": 1796605246122
     },
     "13281": {
@@ -818,8 +818,8 @@
     },
     "7562": {
       "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796436312900
+      "injury_status": "Questionable",
+      "news_updated": 1796866825224
     },
     "5870": {
       "status": "Active",
@@ -854,12 +854,12 @@
     "9228": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796757335270
+      "news_updated": 1796847023903
     },
     "13301": {
       "status": "Active",
       "injury_status": "Out",
-      "news_updated": 1796236201141
+      "news_updated": 1796840121511
     },
     "13414": {
       "status": "Active",
@@ -869,7 +869,7 @@
     "7571": {
       "status": "Active",
       "injury_status": "Questionable",
-      "news_updated": 1796092247955
+      "news_updated": 1796850924597
     },
     "12492": {
       "status": "Active",
@@ -894,7 +894,7 @@
     "4177": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796744133846
+      "news_updated": 1796864124265
     },
     "5001": {
       "status": "Active",
@@ -913,8 +913,8 @@
     },
     "11435": {
       "status": "Active",
-      "injury_status": null,
-      "news_updated": 1796740834885
+      "injury_status": "Questionable",
+      "news_updated": 1796871024973
     },
     "3321": {
       "status": "Active",
@@ -934,12 +934,12 @@
     "12495": {
       "status": "Active",
       "injury_status": "Questionable",
-      "news_updated": 1796736334825
+      "news_updated": 1796841623497
     },
     "11576": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796034349272
+      "news_updated": 1796784938231
     },
     "7002": {
       "status": "Active",
@@ -989,12 +989,12 @@
     "1166": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796625647912
+      "news_updated": 1796868624796
     },
     "5844": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796626247963
+      "news_updated": 1796867424636
     },
     "13264": {
       "status": "Active",
@@ -1009,7 +1009,7 @@
     "3214": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796624447705
+      "news_updated": 1796841921671
     },
     "96": {
       "status": "Active",
@@ -1023,7 +1023,7 @@
     },
     "9480": {
       "status": "Active",
-      "injury_status": "Out",
+      "injury_status": "Questionable",
       "news_updated": 1796422511109
     },
     "12542": {
@@ -1078,8 +1078,8 @@
     },
     "9501": {
       "status": "Active",
-      "injury_status": "Questionable",
-      "news_updated": 1796775937446
+      "injury_status": null,
+      "news_updated": 1796864424356
     },
     "11565": {
       "status": "Active",
@@ -1087,9 +1087,9 @@
       "news_updated": 1796657749566
     },
     "11559": {
-      "status": "Active",
-      "injury_status": "Out",
-      "news_updated": 1796666145848
+      "status": "Inactive",
+      "injury_status": "IR",
+      "news_updated": 1796837121132
     },
     "4017": {
       "status": "Active",
@@ -1169,7 +1169,7 @@
     "13337": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796403915410
+      "news_updated": 1796783438177
     },
     "12504": {
       "status": "Active",
@@ -1179,7 +1179,7 @@
     "3286": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796180155375
+      "news_updated": 1796780737953
     },
     "12499": {
       "status": "Active",
@@ -1229,7 +1229,7 @@
     "11557": {
       "status": "Active",
       "injury_status": null,
-      "news_updated": 1796667945701
+      "news_updated": 1796852724732
     }
   },
   "seen_trending_ids": [
@@ -1317,8 +1317,8 @@
     50109963,
     50550285,
     50531854,
-    50116111,
     49956367,
+    50116111,
     50058769,
     50337296,
     49659411,
@@ -1331,8 +1331,8 @@
     49942037,
     49933851,
     49993238,
-    49749533,
     50109981,
+    49749533,
     49960479,
     50118173,
     49960481,
@@ -1829,7 +1829,7 @@
     "FieldYates": "2115526030832365755",
     "MikeGarafolo": "2115553738794336587"
   },
-  "players_cache_fetched_at": 1796778899.5204058,
+  "players_cache_fetched_at": 1796875064.6379666,
   "alerted_players_recent": {
     "8130": {
       "ts": 1796778899.6193287,
@@ -1839,14 +1839,14 @@
       ]
     },
     "8148": {
-      "ts": 1796597525.904151,
+      "ts": 1796875064.7632236,
       "status_pair": [
         "Active",
-        "Questionable"
+        null
       ]
     },
     "11631": {
-      "ts": 1796654946.4198267,
+      "ts": 1796875064.7633944,
       "status_pair": [
         "Active",
         null
@@ -1860,14 +1860,14 @@
       ]
     },
     "4199": {
-      "ts": 1796654946.4233465,
+      "ts": 1796875064.7611508,
       "status_pair": [
         "Active",
         null
       ]
     },
     "8150": {
-      "ts": 1796701845.3315685,
+      "ts": 1796875064.7645478,
       "status_pair": [
         "Active",
         "Questionable"
@@ -1881,7 +1881,7 @@
       ]
     },
     "5967": {
-      "ts": 1796654946.41939,
+      "ts": 1796875064.7633824,
       "status_pair": [
         "Active",
         null
@@ -1937,10 +1937,10 @@
       ]
     },
     "12481": {
-      "ts": 1796701845.331426,
+      "ts": 1796875064.7658029,
       "status_pair": [
         "Active",
-        "Out"
+        "Questionable"
       ]
     },
     "6130": {
@@ -1958,35 +1958,35 @@
       ]
     },
     "12495": {
-      "ts": 1796701845.3313372,
+      "ts": 1796875064.763109,
       "status_pair": [
         "Active",
         "Questionable"
       ]
     },
     "8408": {
-      "ts": 1796654946.4197178,
+      "ts": 1796875064.7634187,
       "status_pair": [
         "Active",
         null
       ]
     },
     "5850": {
-      "ts": 1796597525.9120927,
+      "ts": 1796875064.761085,
       "status_pair": [
         "Active",
-        null
+        "Questionable"
       ]
     },
     "1166": {
-      "ts": 1796654946.419618,
+      "ts": 1796875064.761236,
       "status_pair": [
         "Active",
         null
       ]
     },
     "11624": {
-      "ts": 1796433234.3969922,
+      "ts": 1796875064.7633092,
       "status_pair": [
         "Active",
         null
@@ -2000,28 +2000,28 @@
       ]
     },
     "10229": {
-      "ts": 1796433234.3957758,
+      "ts": 1796875064.7657845,
       "status_pair": [
         "Active",
         null
       ]
     },
     "9228": {
-      "ts": 1796778899.6190937,
+      "ts": 1796875064.7633698,
       "status_pair": [
         "Active",
         null
       ]
     },
     "8151": {
-      "ts": 1796433234.3988533,
+      "ts": 1796875064.7631598,
       "status_pair": [
         "Active",
         null
       ]
     },
     "1466": {
-      "ts": 1796433234.3959212,
+      "ts": 1796875064.7611814,
       "status_pair": [
         "Active",
         null
@@ -2042,42 +2042,35 @@
       ]
     },
     "4046": {
-      "ts": 1796433234.392,
+      "ts": 1796875064.760986,
       "status_pair": [
         "Active",
         null
       ]
     },
-    "11610": {
-      "ts": 1796228505.9042482,
-      "status_pair": [
-        "Inactive",
-        "IR"
-      ]
-    },
     "13276": {
-      "ts": 1796778899.619391,
+      "ts": 1796875064.76569,
       "status_pair": [
         "Active",
-        "Out"
+        null
       ]
     },
     "5844": {
-      "ts": 1796654946.4229636,
+      "ts": 1796875064.7608964,
       "status_pair": [
         "Active",
         null
       ]
     },
     "9756": {
-      "ts": 1796701845.3315225,
+      "ts": 1796875064.7611282,
       "status_pair": [
         "Active",
-        "Questionable"
+        null
       ]
     },
     "6794": {
-      "ts": 1796654946.422982,
+      "ts": 1796875064.761041,
       "status_pair": [
         "Active",
         null
@@ -2098,24 +2091,17 @@
       ]
     },
     "6770": {
-      "ts": 1796597525.9072342,
+      "ts": 1796875064.7657316,
       "status_pair": [
         "Active",
-        null
-      ]
-    },
-    "11583": {
-      "ts": 1796228505.9702866,
-      "status_pair": [
-        "Inactive",
-        "IR"
+        "Questionable"
       ]
     },
     "6801": {
-      "ts": 1796701845.3312578,
+      "ts": 1796875064.7630901,
       "status_pair": [
         "Active",
-        "Out"
+        "Questionable"
       ]
     },
     "8134": {
@@ -2147,14 +2133,14 @@
       ]
     },
     "13301": {
-      "ts": 1796322016.077357,
+      "ts": 1796875064.761282,
       "status_pair": [
         "Active",
         "Out"
       ]
     },
     "10236": {
-      "ts": 1796654946.4224615,
+      "ts": 1796875064.7633207,
       "status_pair": [
         "Active",
         null
@@ -2168,24 +2154,24 @@
       ]
     },
     "12490": {
-      "ts": 1796433234.397878,
+      "ts": 1796875064.763172,
       "status_pair": [
         "Active",
-        "Out"
+        "Questionable"
       ]
     },
     "9480": {
-      "ts": 1796433234.3969183,
+      "ts": 1796875064.7611642,
       "status_pair": [
         "Active",
-        "Out"
+        "Questionable"
       ]
     },
     "9487": {
-      "ts": 1796433234.3988352,
+      "ts": 1796875064.760857,
       "status_pair": [
         "Active",
-        "Out"
+        "Questionable"
       ]
     },
     "8138": {
@@ -2210,17 +2196,17 @@
       ]
     },
     "4984": {
-      "ts": 1796654946.4230502,
+      "ts": 1796875064.765653,
       "status_pair": [
         "Active",
         null
       ]
     },
     "11566": {
-      "ts": 1796701845.331324,
+      "ts": 1796875064.7657166,
       "status_pair": [
         "Active",
-        "Out"
+        "Questionable"
       ]
     },
     "12507": {
@@ -2231,17 +2217,17 @@
       ]
     },
     "7543": {
-      "ts": 1796654946.4225883,
+      "ts": 1796875064.7610722,
       "status_pair": [
         "Active",
         null
       ]
     },
     "5892": {
-      "ts": 1796654946.4227078,
+      "ts": 1796875064.7628696,
       "status_pair": [
-        "Active",
-        null
+        "Inactive",
+        "IR"
       ]
     },
     "11834": {
@@ -2252,7 +2238,7 @@
       ]
     },
     "9502": {
-      "ts": 1796654946.4228837,
+      "ts": 1796875064.762959,
       "status_pair": [
         "Active",
         "Questionable"
@@ -2266,24 +2252,17 @@
       ]
     },
     "5872": {
-      "ts": 1796701845.331439,
+      "ts": 1796875064.7609704,
       "status_pair": [
         "Active",
-        "Out"
+        "Questionable"
       ]
     },
     "2216": {
-      "ts": 1796597525.912077,
+      "ts": 1796875064.7612233,
       "status_pair": [
         "Active",
-        null
-      ]
-    },
-    "4035": {
-      "ts": 1796228505.9003367,
-      "status_pair": [
-        "Active",
-        null
+        "Questionable"
       ]
     },
     "4034": {
@@ -2329,7 +2308,7 @@
       ]
     },
     "12545": {
-      "ts": 1796541143.6944258,
+      "ts": 1796875064.7632976,
       "status_pair": [
         "Active",
         "Out"
@@ -2357,14 +2336,14 @@
       ]
     },
     "12526": {
-      "ts": 1796654946.42308,
+      "ts": 1796875064.7633455,
       "status_pair": [
         "Active",
         null
       ]
     },
     "2133": {
-      "ts": 1796701845.3316646,
+      "ts": 1796875064.7629182,
       "status_pair": [
         "Inactive",
         "IR"
@@ -2399,17 +2378,17 @@
       ]
     },
     "13279": {
-      "ts": 1796597525.907201,
+      "ts": 1796875064.7630007,
       "status_pair": [
         "Active",
         null
       ]
     },
     "7021": {
-      "ts": 1796654946.4224231,
+      "ts": 1796875064.761059,
       "status_pair": [
         "Active",
-        "Out"
+        "Questionable"
       ]
     },
     "13274": {
@@ -2427,14 +2406,14 @@
       ]
     },
     "13337": {
-      "ts": 1796433234.391757,
+      "ts": 1796875064.7645342,
       "status_pair": [
         "Active",
         null
       ]
     },
     "12534": {
-      "ts": 1796654946.4226122,
+      "ts": 1796875064.765759,
       "status_pair": [
         "Active",
         null
@@ -2448,7 +2427,7 @@
       ]
     },
     "12533": {
-      "ts": 1796597525.9100099,
+      "ts": 1796875064.763334,
       "status_pair": [
         "Active",
         null
@@ -2462,7 +2441,7 @@
       ]
     },
     "5045": {
-      "ts": 1796778899.6194792,
+      "ts": 1796875064.7609105,
       "status_pair": [
         "Active",
         null
@@ -2483,28 +2462,28 @@
       ]
     },
     "11584": {
-      "ts": 1796778899.6192105,
+      "ts": 1796875064.7610269,
       "status_pair": [
         "Active",
         null
       ]
     },
     "12517": {
-      "ts": 1796433234.392197,
+      "ts": 1796875064.76289,
       "status_pair": [
         "Active",
         "Out"
       ]
     },
     "11560": {
-      "ts": 1796701845.3314648,
+      "ts": 1796875064.7656653,
       "status_pair": [
         "Active",
-        "Questionable"
+        null
       ]
     },
     "7526": {
-      "ts": 1796778899.619,
+      "ts": 1796875064.7657044,
       "status_pair": [
         "Active",
         null
@@ -2518,17 +2497,10 @@
       ]
     },
     "7525": {
-      "ts": 1796778899.619221,
+      "ts": 1796875064.763358,
       "status_pair": [
         "Active",
-        null
-      ]
-    },
-    "3286": {
-      "ts": 1796228505.902642,
-      "status_pair": [
-        "Active",
-        null
+        "Questionable"
       ]
     },
     "13294": {
@@ -2546,21 +2518,21 @@
       ]
     },
     "8210": {
-      "ts": 1796597525.909957,
+      "ts": 1796875064.7632346,
       "status_pair": [
         "Active",
         null
       ]
     },
     "4037": {
-      "ts": 1796778899.6193051,
+      "ts": 1796875064.7612095,
       "status_pair": [
         "Active",
         "Questionable"
       ]
     },
     "4866": {
-      "ts": 1796654946.42284,
+      "ts": 1796875064.7630625,
       "status_pair": [
         "Active",
         null
@@ -2581,17 +2553,17 @@
       ]
     },
     "6790": {
-      "ts": 1796701845.3314893,
+      "ts": 1796875064.7631345,
       "status_pair": [
         "Active",
-        null
+        "Questionable"
       ]
     },
     "11632": {
-      "ts": 1796701845.3313627,
+      "ts": 1796875064.7630274,
       "status_pair": [
         "Active",
-        null
+        "Questionable"
       ]
     },
     "13269": {
@@ -2651,24 +2623,24 @@
       ]
     },
     "8167": {
-      "ts": 1796597525.9072123,
+      "ts": 1796875064.7657437,
       "status_pair": [
         "Active",
-        null
+        "Questionable"
       ]
     },
     "12501": {
-      "ts": 1796597525.91011,
+      "ts": 1796875064.7609386,
       "status_pair": [
         "Active",
         "Questionable"
       ]
     },
     "13346": {
-      "ts": 1796597525.9099116,
+      "ts": 1796875064.763247,
       "status_pair": [
         "Active",
-        null
+        "Questionable"
       ]
     },
     "9488": {
@@ -2679,10 +2651,10 @@
       ]
     },
     "11559": {
-      "ts": 1796701845.3312883,
+      "ts": 1796875064.7655613,
       "status_pair": [
-        "Active",
-        "Out"
+        "Inactive",
+        "IR"
       ]
     },
     "9753": {
@@ -2693,42 +2665,42 @@
       ]
     },
     "11586": {
-      "ts": 1796433234.3920496,
+      "ts": 1796875064.7629323,
       "status_pair": [
         "Active",
         null
       ]
     },
     "8112": {
-      "ts": 1796597525.9072917,
-      "status_pair": [
-        "Active",
-        "Questionable"
-      ]
-    },
-    "12506": {
-      "ts": 1796654946.419792,
+      "ts": 1796875064.7629716,
       "status_pair": [
         "Active",
         null
       ]
     },
+    "12506": {
+      "ts": 1796875064.7612596,
+      "status_pair": [
+        "Active",
+        "Questionable"
+      ]
+    },
     "7611": {
-      "ts": 1796654946.4231927,
+      "ts": 1796875064.761014,
       "status_pair": [
         "Active",
         null
       ]
     },
     "9501": {
-      "ts": 1796701845.3309429,
+      "ts": 1796875064.7656178,
       "status_pair": [
         "Active",
-        "Questionable"
+        null
       ]
     },
     "12512": {
-      "ts": 1796597525.9043403,
+      "ts": 1796875064.765637,
       "status_pair": [
         "Active",
         "Questionable"
@@ -2742,10 +2714,10 @@
       ]
     },
     "13286": {
-      "ts": 1796541143.6957383,
+      "ts": 1796875064.7645106,
       "status_pair": [
-        "Active",
-        "Out"
+        "Inactive",
+        "IR"
       ]
     },
     "7569": {
@@ -2756,21 +2728,21 @@
       ]
     },
     "7553": {
-      "ts": 1796778899.619401,
+      "ts": 1796875064.7611163,
       "status_pair": [
         "Active",
-        null
+        "Questionable"
       ]
     },
     "13298": {
-      "ts": 1796654946.4228692,
+      "ts": 1796875064.7629044,
       "status_pair": [
         "Active",
-        null
+        "Questionable"
       ]
     },
     "4177": {
-      "ts": 1796778899.619142,
+      "ts": 1796875064.765678,
       "status_pair": [
         "Active",
         null
@@ -2785,13 +2757,6 @@
     },
     "9509": {
       "ts": 1796597525.9101303,
-      "status_pair": [
-        "Active",
-        null
-      ]
-    },
-    "10213": {
-      "ts": 1796228505.902606,
       "status_pair": [
         "Active",
         null
@@ -2826,10 +2791,10 @@
       ]
     },
     "1479": {
-      "ts": 1796701845.3310354,
+      "ts": 1796875064.7608776,
       "status_pair": [
         "Active",
-        "Questionable"
+        null
       ]
     },
     "4943": {
@@ -2847,21 +2812,21 @@
       ]
     },
     "421": {
-      "ts": 1796377508.4845922,
+      "ts": 1796875064.763148,
       "status_pair": [
         "Active",
-        "Questionable"
+        null
       ]
     },
     "8154": {
-      "ts": 1796322016.074282,
+      "ts": 1796875064.7631216,
       "status_pair": [
         "Inactive",
         "IR"
       ]
     },
     "9484": {
-      "ts": 1796654946.4234824,
+      "ts": 1796875064.764566,
       "status_pair": [
         "Active",
         null
@@ -2882,7 +2847,7 @@
       ]
     },
     "3214": {
-      "ts": 1796654946.4229474,
+      "ts": 1796875064.7629867,
       "status_pair": [
         "Active",
         null
@@ -2903,7 +2868,7 @@
       ]
     },
     "11557": {
-      "ts": 1796654946.419491,
+      "ts": 1796875064.7632086,
       "status_pair": [
         "Active",
         null
@@ -2931,17 +2896,17 @@
       ]
     },
     "9221": {
-      "ts": 1796701845.3310099,
+      "ts": 1796875064.7610996,
       "status_pair": [
         "Active",
         "Questionable"
       ]
     },
     "7562": {
-      "ts": 1796493696.4138243,
+      "ts": 1796875064.7607982,
       "status_pair": [
         "Active",
-        null
+        "Questionable"
       ]
     },
     "6786": {
@@ -2959,7 +2924,105 @@
       ]
     },
     "11435": {
-      "ts": 1796701845.3315105,
+      "ts": 1796875064.763283,
+      "status_pair": [
+        "Active",
+        "Questionable"
+      ]
+    },
+    "8146": {
+      "ts": 1796875064.7609262,
+      "status_pair": [
+        "Active",
+        null
+      ]
+    },
+    "3286": {
+      "ts": 1796875064.7609982,
+      "status_pair": [
+        "Active",
+        null
+      ]
+    },
+    "12518": {
+      "ts": 1796875064.7611396,
+      "status_pair": [
+        "Active",
+        null
+      ]
+    },
+    "8155": {
+      "ts": 1796875064.7611954,
+      "status_pair": [
+        "Active",
+        null
+      ]
+    },
+    "11576": {
+      "ts": 1796875064.7612474,
+      "status_pair": [
+        "Active",
+        null
+      ]
+    },
+    "10213": {
+      "ts": 1796875064.7629468,
+      "status_pair": [
+        "Active",
+        null
+      ]
+    },
+    "3198": {
+      "ts": 1796875064.763014,
+      "status_pair": [
+        "Active",
+        null
+      ]
+    },
+    "11604": {
+      "ts": 1796875064.7630424,
+      "status_pair": [
+        "Active",
+        "Questionable"
+      ]
+    },
+    "7571": {
+      "ts": 1796875064.7630744,
+      "status_pair": [
+        "Active",
+        "Questionable"
+      ]
+    },
+    "12527": {
+      "ts": 1796875064.7632601,
+      "status_pair": [
+        "Active",
+        null
+      ]
+    },
+    "9997": {
+      "ts": 1796875064.763405,
+      "status_pair": [
+        "Active",
+        null
+      ]
+    },
+    "11564": {
+      "ts": 1796875064.7655792,
+      "status_pair": [
+        "Active",
+        "Out"
+      ]
+    },
+    "12474": {
+      "ts": 1796875064.7655962,
+      "status_pair": [
+        "Active",
+        null
+      ]
+    },
+    "6813": {
+      "ts": 1796875064.7657702,
       "status_pair": [
         "Active",
         null
